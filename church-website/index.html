@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grace Community Church | Welcome Home</title>
+  <meta name="description" content="Grace Community Church in Springfield. Join us Sundays at 9:00 and 11:00 AM. A place to belong, believe, and become." />
+  <meta property="og:title" content="Grace Community Church" />
+  <meta property="og:description" content="Join us Sundays at 9:00 and 11:00 AM. A place to belong, believe, and become." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1505275350441-83dcda8eeef5?q=80&w=1600&auto=format&fit=crop" />
+  <meta name="theme-color" content="#4f46e5" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { brand: { DEFAULT: '#4f46e5' } },
+          fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui'], serif: ['Playfair Display', 'ui-serif', 'Georgia'] }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⛪</text></svg>">
+</head>
+<body class="bg-white text-slate-800 antialiased">
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur supports-[backdrop-filter]:bg-white/60 border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <a href="index.html" class="flex items-center gap-2 group" aria-label="Grace Community Church">
+          <span class="text-2xl font-serif font-extrabold tracking-tight text-slate-900 group-hover:text-brand">Grace</span>
+          <span class="text-2xl font-serif font-extrabold tracking-tight text-brand">Church</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8 text-[15px]">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="sermons.html" class="nav-link">Sermons</a>
+          <a href="ministries.html" class="nav-link">Ministries</a>
+          <a href="events.html" class="nav-link">Events</a>
+          <a href="give.html" class="nav-link">Give</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a href="contact.html#plan-visit" class="hidden sm:inline-flex rounded-md bg-brand px-4 py-2 text-white font-medium shadow hover:bg-indigo-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">Plan a Visit</a>
+          <button id="mobile-menu-button" class="md:hidden inline-flex items-center justify-center rounded-md p-2 text-slate-700 hover:bg-slate-100" aria-label="Open menu" aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 5.75h16.5M3.75 12h16.5M3.75 18.25h16.5"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white">
+      <nav class="px-4 py-3 flex flex-col gap-2 text-[15px]">
+        <a href="index.html" class="nav-link py-2">Home</a>
+        <a href="about.html" class="nav-link py-2">About</a>
+        <a href="sermons.html" class="nav-link py-2">Sermons</a>
+        <a href="ministries.html" class="nav-link py-2">Ministries</a>
+        <a href="events.html" class="nav-link py-2">Events</a>
+        <a href="give.html" class="nav-link py-2">Give</a>
+        <a href="contact.html" class="nav-link py-2">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="relative isolate">
+      <img src="https://images.unsplash.com/photo-1520975930467-2f96a8bda9f5?q=80&w=2000&auto=format&fit=crop" alt="Church interior" class="absolute inset-0 -z-10 h-full w-full object-cover" />
+      <div class="absolute inset-0 -z-10 bg-slate-900/60"></div>
+      <div class="mx-auto max-w-7xl py-24 sm:py-32 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <h1 class="font-serif text-4xl sm:text-6xl font-extrabold tracking-tight text-white">Welcome Home</h1>
+          <p class="mt-6 text-lg text-slate-100 max-w-xl">We are a Jesus-centered community in Springfield. Join us Sundays at 9:00 and 11:00 AM — there’s a place for you.</p>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="contact.html#plan-visit" class="inline-flex items-center justify-center rounded-md bg-brand px-6 py-3 text-white font-semibold shadow-lg hover:bg-indigo-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">Plan a Visit</a>
+            <a href="sermons.html" class="inline-flex items-center justify-center rounded-md bg-white/90 px-6 py-3 text-slate-900 font-semibold shadow hover:bg-white">Watch Sermons</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service times + location -->
+    <section class="bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="rounded-xl border border-slate-200 p-6 card-hover">
+            <div class="text-sm font-medium text-brand">Sundays</div>
+            <h3 class="mt-1 text-xl font-semibold text-slate-900">9:00 AM & 11:00 AM</h3>
+            <p class="mt-2 text-slate-600">Kids ministry available during both services.</p>
+          </div>
+          <div class="rounded-xl border border-slate-200 p-6 card-hover">
+            <div class="text-sm font-medium text-brand">Midweek</div>
+            <h3 class="mt-1 text-xl font-semibold text-slate-900">Wednesdays 7:00 PM</h3>
+            <p class="mt-2 text-slate-600">Prayer, youth, and groups for all ages.</p>
+          </div>
+          <div class="rounded-xl border border-slate-200 p-6 card-hover">
+            <div class="text-sm font-medium text-brand">Location</div>
+            <h3 class="mt-1 text-xl font-semibold text-slate-900">123 Main St, Springfield</h3>
+            <p class="mt-2 text-slate-600">Plan your first visit for parking and check-in details.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured sermon -->
+    <section class="bg-slate-50">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+          <div>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900">Latest Message</h2>
+            <p class="mt-3 text-slate-600">“Hope in Every Season” — Pastor John Doe</p>
+            <div class="mt-6 rounded-xl border border-slate-200 bg-white p-6">
+              <audio controls class="w-full"> 
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg" />
+                Your browser does not support the audio element.
+              </audio>
+              <div class="mt-4 flex gap-3">
+                <a href="sermons.html" class="inline-flex items-center rounded-md bg-brand px-4 py-2 text-white font-medium shadow hover:bg-indigo-600">All Sermons</a>
+                <a href="#" class="inline-flex items-center rounded-md border border-slate-300 px-4 py-2 text-slate-700 font-medium hover:bg-slate-50">Notes (PDF)</a>
+              </div>
+            </div>
+          </div>
+          <div class="relative">
+            <img class="w-full h-80 object-cover rounded-xl shadow-lg" src="https://images.unsplash.com/photo-1482192505345-5655af888cc4?q=80&w=1200&auto=format&fit=crop" alt="People in church" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming events -->
+    <section class="bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div class="flex items-end justify-between gap-4">
+          <div>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900">Upcoming Events</h2>
+            <p class="mt-2 text-slate-600">Stay connected with what’s happening this month.</p>
+          </div>
+          <a href="events.html" class="hidden sm:inline-flex rounded-md border border-slate-300 px-4 py-2 text-slate-700 font-medium hover:bg-slate-50">View all</a>
+        </div>
+        <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="rounded-xl border border-slate-200 overflow-hidden card-hover">
+            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=1200&auto=format&fit=crop" alt="Community night" class="h-44 w-full object-cover" />
+            <div class="p-5">
+              <div class="text-sm font-medium text-brand">Mar 10, 7:00 PM</div>
+              <h3 class="mt-1 text-lg font-semibold text-slate-900">Worship & Prayer Night</h3>
+              <p class="mt-2 text-slate-600">Join us for an evening of worship and prayer as a church family.</p>
+            </div>
+          </article>
+          <article class="rounded-xl border border-slate-200 overflow-hidden card-hover">
+            <img src="https://images.unsplash.com/photo-1451933335233-cb7b1010e3b7?q=80&w=1200&auto=format&fit=crop" alt="Youth retreat" class="h-44 w-full object-cover" />
+            <div class="p-5">
+              <div class="text-sm font-medium text-brand">Mar 22–24</div>
+              <h3 class="mt-1 text-lg font-semibold text-slate-900">Youth Spring Retreat</h3>
+              <p class="mt-2 text-slate-600">A weekend away to encounter Jesus and build lasting friendships.</p>
+            </div>
+          </article>
+          <article class="rounded-xl border border-slate-200 overflow-hidden card-hover">
+            <img src="https://images.unsplash.com/photo-1478476868527-002ae3f3e159?q=80&w=1200&auto=format&fit=crop" alt="Serve day" class="h-44 w-full object-cover" />
+            <div class="p-5">
+              <div class="text-sm font-medium text-brand">Apr 6, 9:00 AM</div>
+              <h3 class="mt-1 text-lg font-semibold text-slate-900">Serve Day: Love Our City</h3>
+              <p class="mt-2 text-slate-600">Let’s serve our neighbors through practical projects and prayer.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ministries -->
+    <section class="bg-slate-50">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900">Ministries for Everyone</h2>
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="rounded-xl border border-slate-200 bg-white p-6 card-hover">
+            <h3 class="text-lg font-semibold text-slate-900">Kids</h3>
+            <p class="mt-2 text-slate-600">Safe, fun, and Bible-centered programs for infants through 5th grade.</p>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-white p-6 card-hover">
+            <h3 class="text-lg font-semibold text-slate-900">Youth</h3>
+            <p class="mt-2 text-slate-600">Middle and high school students growing in faith and community.</p>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-white p-6 card-hover">
+            <h3 class="text-lg font-semibold text-slate-900">Groups</h3>
+            <p class="mt-2 text-slate-600">Small groups meet throughout the week in homes and at the church.</p>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-white p-6 card-hover">
+            <h3 class="text-lg font-semibold text-slate-900">Worship</h3>
+            <p class="mt-2 text-slate-600">A community of musicians and creatives leading our church in praise.</p>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-white p-6 card-hover">
+            <h3 class="text-lg font-semibold text-slate-900">Outreach</h3>
+            <p class="mt-2 text-slate-600">Serving Springfield through local partnerships and global missions.</p>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-white p-6 card-hover">
+            <h3 class="text-lg font-semibold text-slate-900">Care</h3>
+            <p class="mt-2 text-slate-600">Prayer, counseling referrals, and practical support in hard seasons.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="relative isolate overflow-hidden">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-r from-indigo-600 to-violet-600"></div>
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 text-white">
+        <div class="grid grid-cols-1 items-center gap-8 md:grid-cols-3">
+          <div class="md:col-span-2">
+            <h3 class="font-serif text-3xl font-bold">We’d love to meet you</h3>
+            <p class="mt-2 text-indigo-100">Whether you’re new to church or looking for a new home, you are welcome here.</p>
+          </div>
+          <div class="md:text-right">
+            <a href="contact.html#plan-visit" class="inline-flex items-center justify-center rounded-md bg-white px-6 py-3 text-slate-900 font-semibold shadow hover:bg-indigo-50">Plan your visit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="md:col-span-2">
+          <div class="flex items-center gap-2">
+            <span class="text-xl font-serif font-extrabold text-slate-900">Grace</span>
+            <span class="text-xl font-serif font-extrabold text-brand">Church</span>
+          </div>
+          <p class="mt-3 text-slate-600 max-w-md">A place to belong, believe, and become. Sundays at 9:00 and 11:00 AM.</p>
+        </div>
+        <div>
+          <div class="text-sm font-semibold text-slate-900">Visit</div>
+          <ul class="mt-3 space-y-2 text-slate-600">
+            <li>123 Main St<br/>Springfield, USA</li>
+            <li>Sunday: 9:00 & 11:00 AM</li>
+            <li>Wednesday: 7:00 PM</li>
+          </ul>
+        </div>
+        <div>
+          <div class="text-sm font-semibold text-slate-900">Connect</div>
+          <ul class="mt-3 space-y-2 text-slate-600">
+            <li><a class="hover:text-brand" href="mailto:hello@gracechurch.org">hello@gracechurch.org</a></li>
+            <li><a class="hover:text-brand" href="#">Facebook</a></li>
+            <li><a class="hover:text-brand" href="#">YouTube</a></li>
+            <li><a class="hover:text-brand" href="#">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-10 border-t border-slate-200 pt-6 text-sm text-slate-500 flex flex-col sm:flex-row items-center justify-between">
+        <p>© <span id="current-year"></span> Grace Community Church. All rights reserved.</p>
+        <p class="mt-2 sm:mt-0">Springfield, USA</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
